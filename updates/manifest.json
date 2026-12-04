@@ -1,0 +1,25 @@
+{
+  "built_at": "2026-12-04T06:07:16",
+  "files": [
+    {
+      "path": "config/branding.json",
+      "sha256": "c6e65d9db0561bdf6fbad3f4484e12883d347a6b94d072682072b6cd825b7076"
+    },
+    {
+      "path": "config/prompts.json",
+      "sha256": "18f284e20cb820a88eb5d8276857d7b7ec5cb25c0544e82f1584fa18b99e5536"
+    },
+    {
+      "path": "config/safety.json",
+      "sha256": "0c5575646b4f5a7338c0c6c734018ccb4cb74e17f4c81e94c45558b61ef6cfab"
+    },
+    {
+      "path": "config/templates.json",
+      "sha256": "4cf712c38d31588377230501cd73364b9d839105d005d3dd4871bbb722e4cf22"
+    }
+  ],
+  "note": "Masterpiece prompts: reliable auto clicker, no junk extensions, safer mouse automation.",
+  "product": "CodeForge",
+  "studio": "Crimson Widow Studios",
+  "version": "3.1.1"
+}
